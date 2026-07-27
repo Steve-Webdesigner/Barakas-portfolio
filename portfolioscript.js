@@ -135,6 +135,35 @@
   }
 
   reveal();
+
+  // ---- Progress bar animation (Skills page) ----
+  function animateProgressBars() {
+    const progressBars = document.querySelectorAll('.skill-item .progress');
+    const windowHeight = window.innerHeight;
+    const revealPoint = 80;
+
+    progressBars.forEach(function(bar) {
+      const barTop = bar.closest('.skill-item').getBoundingClientRect().top;
+      const targetWidth = bar.getAttribute('data-width') || bar.style.width || '0';
+
+      if (barTop < windowHeight - revealPoint) {
+        // Start from 0 and animate to target
+        bar.style.width = '0%';
+        // Force reflow
+        void bar.offsetWidth;
+        // Animate to target
+        bar.style.width = targetWidth + '%';
+      }
+    });
+  }
+
+  // Run on scroll and on load
+  window.addEventListener('scroll', animateProgressBars);
+  window.addEventListener('load', function() {
+    // Small delay to ensure DOM is fully painted
+    setTimeout(animateProgressBars, 200);
+  });
+  animateProgressBars();
 })();
 
 // ==============================
