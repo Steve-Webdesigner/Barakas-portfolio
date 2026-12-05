@@ -132,6 +132,13 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   ];
 
+  // Keep blog statistics in sync with the articles list
+  const statArticles = document.getElementById('stat-articles');
+  const statCategories = document.getElementById('stat-categories');
+  if (statArticles) statArticles.textContent = articles.length;
+  if (statCategories) statCategories.textContent = new Set(articles.map(a => a.category)).size;
+
+
   // ============================================================
   // 2. RENDER FEATURED ARTICLE
   // ============================================================

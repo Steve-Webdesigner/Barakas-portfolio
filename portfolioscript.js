@@ -94,7 +94,7 @@
   }
 
   // ---- Typing effect (existing feature) ----
-  const text = ['Full Stack Web Developer', 'Frontend Developer', 'UI/UX Enthusiast'];
+  const text = ['Math & Physics Educator-in-Training', 'EdTech Builder', 'Lifelong Learner'];
   let count = 0;
   let index = 0;
 
@@ -171,15 +171,18 @@
 // ==============================
 
 // Initialize EmailJS
-emailjs.init({
-    publicKey: "kIx8f3qys4GStYKWw",
-});
+// (Only on pages that load the EmailJS library, i.e. the contact page)
+if (typeof emailjs !== "undefined") {
+    emailjs.init({
+        publicKey: "kIx8f3qys4GStYKWw",
+    });
+}
 
 const contactForm = document.getElementById("contact-form");
 const statusMessage = document.getElementById("status-message");
 
 // Only run on the contact page
-if (contactForm) {
+if (contactForm && typeof emailjs !== "undefined") {
 
     contactForm.addEventListener("submit", function (e) {
 

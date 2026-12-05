@@ -1,4 +1,3 @@
-<body>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,29 +6,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>About Me | Stephen Baraka</title>
+  <meta name="description" content="About Stephen Baraka – B.Ed Science student (Mathematics &amp; Physics) at the University of Embu and builder of interactive learning tools.">
 
   <!-- GOOGLE FONT -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- FONT AWESOME -->
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="portfoliostyle.fixed.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="portfoliostyle.fixed.css">
 </head>
 
 <body>
- 
+
   <header class="navbar">
     <div class="logo">
       <span class="logo-mark">SB</span>
       <span class="logo-text">Stephen Baraka</span>
     </div>
 
-<nav class="nav-links">
+    <nav class="nav-links">
       <a href="index.html">Home</a>
       <a class="active" href="about.html">About</a>
       <a href="skills.html">Skills</a>
@@ -38,207 +35,187 @@
       <a href="contact.html">Contact</a>
     </nav>
 
-<div class="menu-btn" aria-label="Open navigation menu" role="button" tabindex="0">
+    <div class="menu-btn" aria-label="Open navigation menu" role="button" tabindex="0">
       <i class="fa-solid fa-bars" aria-hidden="true"></i>
     </div>
   </header>
 
   <!-- ABOUT SECTION -->
-
   <section class="about-section">
 
     <div class="about-container">
 
       <!-- LEFT -->
-
       <div class="about-text">
 
-        <span class="section-tag">
-          ABOUT ME
-        </span>
+        <span class="section-tag">ABOUT ME</span>
 
         <h1 class="section-title">
-          Building <span class="highlight">Modern</span> &
-          Creative Digital Experiences
+          A Future <span class="highlight">Math &amp; Physics</span> Teacher Who Builds Learning Tools
         </h1>
 
         <p class="section-description">
-          I am Stephen Baraka, a passionate Full Stack Web Developer
-          focused on building responsive, visually appealing,
-          and user-friendly websites.
+          I'm Stephen Baraka, a first-year Bachelor of Education (Science) student at the
+          University of Embu, training to teach Mathematics and Physics.
         </p>
 
         <p class="section-description">
-          I enjoy transforming ideas into modern digital experiences
-          using clean code, creative UI design, and smooth user interactions.
+          Alongside my studies, I teach myself web development. I started by building websites,
+          and I now use those skills to make interactive tools that help students see
+          how mathematical and physical ideas work, not just memorise them.
         </p>
 
         <div class="about-buttons">
-
           <a href="projects.html" class="btn primary-btn">
-            <i class="fa-solid fa-briefcase"></i>
-            View Projects
+            <i class="fa-solid fa-flask"></i>
+            See My Projects
           </a>
 
           <a href="contact.html" class="btn secondary-btn">
             <i class="fa-solid fa-envelope"></i>
-            Contact Me
+            Get in Touch
           </a>
-          
-
         </div>
 
       </div>
 
-      <!-- RIGHT -->
-
+      <!-- RIGHT: PHOTO -->
       <div class="about-image">
-
         <div class="image-card">
-
-          <img src="images/about-image.png" alt="Stephen Baraka">
-
+          <!--
+            PHOTO PLACEHOLDER
+            When you have a photo, save it as images/stephen.jpg and replace the
+            <div class="photo-placeholder">...</div> below with:
+            <img src="images/stephen.jpg" alt="Stephen Baraka">
+          -->
+          <div class="photo-placeholder">
+            <i class="fa-solid fa-user-graduate"></i>
+            <span>Photo coming soon</span>
+          </div>
         </div>
-
       </div>
 
     </div>
 
   </section>
 
-  <!-- SKILLS -->
+  <!-- EDUCATION -->
+  <section class="info-section reveal">
 
-  <section class="skills-section">
+    <span class="section-tag">EDUCATION</span>
+    <h2 class="section-title">Where I'm Studying</h2>
 
-    <div class="skills-header">
-
-      <span class="section-tag">
-        MY SKILLS
-      </span>
-
-      <h2 class="section-title">
-        Technical Expertise
-      </h2>
-
+    <div class="edu-card">
+      <div class="edu-icon"><i class="fa-solid fa-building-columns"></i></div>
+      <div>
+        <h3>Bachelor of Education (Science)</h3>
+        <p class="edu-school">University of Embu</p>
+        <p class="edu-meta">Teaching subjects: Mathematics &amp; Physics · Year 1 · Expected graduation 2030</p>
+      </div>
     </div>
 
-    <div class="skills-grid">
+    <h3 class="sub-title">Units I've Covered So Far</h3>
 
-      <!-- HTML -->
-
-      <div class="skill-card">
-
-        <div class="skill-top">
-          <span>HTML / CSS</span>
-          <span>95%</span>
-        </div>
-
-        <div class="progress-bar">
-          <div class="progress" style="width:95%"></div>
-        </div>
-
+    <div class="course-grid">
+      <div class="course-card">
+        <i class="fa-solid fa-square-root-variable"></i>
+        <h4>Basic Mathematics</h4>
+        <span>Mathematics</span>
       </div>
-
-      <!-- JS -->
-
-      <div class="skill-card">
-
-        <div class="skill-top">
-          <span>JavaScript</span>
-          <span>85%</span>
-        </div>
-
-        <div class="progress-bar">
-          <div class="progress" style="width:85%"></div>
-        </div>
-
+      <div class="course-card">
+        <i class="fa-solid fa-chart-line"></i>
+        <h4>Calculus I</h4>
+        <span>Mathematics</span>
       </div>
-
-      <!-- REACT -->
-
-      <div class="skill-card">
-
-        <div class="skill-top">
-          <span>React</span>
-          <span>80%</span>
-        </div>
-
-        <div class="progress-bar">
-          <div class="progress" style="width:80%"></div>
-        </div>
-
+      <div class="course-card">
+        <i class="fa-solid fa-gears"></i>
+        <h4>Mechanics I</h4>
+        <span>Physics</span>
       </div>
-
-      <!-- UI UX -->
-
-      <div class="skill-card">
-
-        <div class="skill-top">
-          <span>UI / UX Design</span>
-          <span>78%</span>
-        </div>
-
-        <div class="progress-bar">
-          <div class="progress" style="width:78%"></div>
-        </div>
-
+      <div class="course-card">
+        <i class="fa-solid fa-wave-square"></i>
+        <h4>Waves &amp; Optics</h4>
+        <span>Physics</span>
       </div>
-
     </div>
 
   </section>
 
-  <!-- STATS -->
+  <!-- TEACHING PHILOSOPHY -->
+  <section class="info-section reveal">
 
-  <section class="stats-section">
+    <span class="section-tag">MY APPROACH</span>
+    <h2 class="section-title">How I Think About Teaching</h2>
 
-    <div class="stats-container">
-
-      <div class="stat-card">
-        <h2>1+</h2>
-        <p>Years Experience</p>
+    <div class="philosophy-grid">
+      <div class="philosophy-card">
+        <i class="fa-solid fa-eye"></i>
+        <h3>Make It Visible</h3>
+        <p>Many students struggle with Math and Physics because the ideas feel abstract. I believe a good graph, diagram or simulation can make a concept click.</p>
       </div>
-
-      <div class="stat-card">
-        <h2>3+</h2>
-        <p>Projects Completed</p>
+      <div class="philosophy-card">
+        <i class="fa-solid fa-shoe-prints"></i>
+        <h3>Step by Step</h3>
+        <p>Students learn best when they can follow each step and check their own work. That's why I'm building tools that show the working, not just the answer.</p>
       </div>
-
-      <div class="stat-card">
-        <h2>15+</h2>
-        <p>Happy Clients</p>
+      <div class="philosophy-card">
+        <i class="fa-solid fa-earth-africa"></i>
+        <h3>Connect to Real Life</h3>
+        <p>Physics is everywhere, from a boda boda going round a corner to light passing through a window. I want learners to see the subject in their own world.</p>
       </div>
+    </div>
 
-      <div class="stat-card">
-        <h2>100%</h2>
-        <p>Passion & Dedication</p>
+  </section>
+
+  <!-- JOURNEY TIMELINE -->
+  <section class="info-section reveal">
+
+    <span class="section-tag">MY JOURNEY</span>
+    <h2 class="section-title">Where I've Been &amp; Where I'm Going</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-year">The start</span>
+        <h3>Discovered web development</h3>
+        <p>Taught myself HTML, CSS and JavaScript, then built projects like DataVista and Internhub Kenya.</p>
       </div>
-
+      <div class="timeline-item">
+        <span class="timeline-year">2026</span>
+        <h3>Started my B.Ed Science at the University of Embu</h3>
+        <p>Began training as a Mathematics and Physics teacher.</p>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-year">Now</span>
+        <h3>Building my first learning tool</h3>
+        <p>Working on a step-by-step differentiation calculator based on what I'm learning in Calculus I.</p>
+      </div>
+      <div class="timeline-item future">
+        <span class="timeline-year">2030</span>
+        <h3>Graduate as a qualified teacher</h3>
+        <p>Goal: teach Math and Physics in the classroom while creating EdTech tools for Kenyan learners.</p>
+      </div>
     </div>
 
   </section>
 
   <!-- QUOTE -->
-
   <section class="quote-section">
-
     <div class="quote-box">
-
       <i class="fa-solid fa-quote-left"></i>
-
       <p>
-        I build websites not just to look good,
-        but to create experiences users genuinely enjoy.
+        I don't just want students to get the right answer.
+        I want them to understand why it's right.
       </p>
-
-      <span>
-        — Stephen Baraka
-      </span>
-
+      <span>— Stephen Baraka</span>
     </div>
-
   </section>
-<script src="portfolioscript.js"></script>
+
+  <footer class="footer">
+    <h2>Stephen Baraka</h2>
+    <p>Teaching Math &amp; Physics, one interactive idea at a time.</p>
+  </footer>
+
+  <script src="portfolioscript.js"></script>
 </body>
 
 </html>
